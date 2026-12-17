@@ -11,7 +11,7 @@ public class GameControl : MonoBehaviour
     void Awake()
     {
         if (instance == null){
-            instance == this;
+            
         }
         else if (instance != this)
         {
